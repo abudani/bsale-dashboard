@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:39:27.163185Z",
+  "updated_at": "2026-12-02T05:13:47.051814Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4548,6 +4548,14 @@
     "1333": {
       "name": "SERVICIOS DE SALUD Y ESTETICA CLINICA MUNICH SPA.",
       "rut": "76706523-K"
+    },
+    "1334": {
+      "name": "CLINICA HIPERBARICA",
+      "rut": "77046289-4"
+    },
+    "1335": {
+      "name": "DOCTORA ANDREA ORTEGA ARJONA E.I.R.L",
+      "rut": "78427321-0"
     }
   },
   "months": [
@@ -9080,6 +9088,24 @@
           "FINE": 0
         }
       },
+      "top_clients": []
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "count_facturas": 0,
+      "count_nc": 0,
+      "neto_facturas": 0,
+      "neto_nc": 0,
+      "total_neto": 0,
+      "by_day": [],
+      "by_vendor": {},
+      "by_brand": {
+        "Teoxane": 0,
+        "RRS HA Long Lasting": 0,
+        "FINE": 0
+      },
+      "by_vendor_brand": {},
       "top_clients": []
     }
   ]
