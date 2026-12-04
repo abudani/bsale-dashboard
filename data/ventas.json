@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:37:09.092144Z",
+  "updated_at": "2026-12-04T16:32:24.418732Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4556,6 +4556,18 @@
     "1335": {
       "name": "DOCTORA ANDREA ORTEGA ARJONA E.I.R.L",
       "rut": "78427321-0"
+    },
+    "1336": {
+      "name": "CLINICA ODONTOLOGICA L.C SPA",
+      "rut": "77837227-4"
+    },
+    "1337": {
+      "name": "DENTAL DE LA PARRA SPA",
+      "rut": "77601965-8"
+    },
+    "1338": {
+      "name": "Clinica Estética Kállos SpA",
+      "rut": "78430189-3"
     }
   },
   "months": [
@@ -9094,18 +9106,29 @@
       "year": 2026,
       "month": 12,
       "count_facturas": 0,
-      "count_nc": 0,
+      "count_nc": 1,
       "neto_facturas": 0,
-      "neto_nc": 0,
-      "total_neto": 0,
+      "neto_nc": 6093984,
+      "total_neto": -6093984,
       "by_day": [],
-      "by_vendor": {},
+      "by_vendor": {
+        "Sin asignar": {
+          "count": 0,
+          "neto": -6093984
+        }
+      },
       "by_brand": {
-        "Teoxane": 0,
+        "Teoxane": -6093984,
         "RRS HA Long Lasting": 0,
         "FINE": 0
       },
-      "by_vendor_brand": {},
+      "by_vendor_brand": {
+        "Sin asignar": {
+          "Teoxane": -6093984,
+          "RRS HA Long Lasting": 0,
+          "FINE": 0
+        }
+      },
       "top_clients": []
     }
   ]
