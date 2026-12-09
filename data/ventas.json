@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:54:24.742205Z",
+  "updated_at": "2026-12-09T22:57:12.500295Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4568,6 +4568,10 @@
     "1338": {
       "name": "Clinica Estética Kállos SpA",
       "rut": "78430189-3"
+    },
+    "1339": {
+      "name": "CLINICA C Y M  MEDICINA INTEGRAL SPA",
+      "rut": "77892257-6"
     }
   },
   "months": [
