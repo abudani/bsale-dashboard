@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:15:35.582619Z",
+  "updated_at": "2026-12-16T03:20:33.953757Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4572,6 +4572,14 @@
     "1339": {
       "name": "CLINICA C Y M  MEDICINA INTEGRAL SPA",
       "rut": "77892257-6"
+    },
+    "1340": {
+      "name": "Bellavista spa",
+      "rut": "78351811-2"
+    },
+    "1341": {
+      "name": "Nathaly Pérez",
+      "rut": "16323314-2"
     }
   },
   "months": [
