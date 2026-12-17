@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:31:51.066802Z",
+  "updated_at": "2026-12-17T14:46:38.071583Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4584,6 +4584,18 @@
     "1342": {
       "name": "JOCELYN RIVAS LOPEZ EIRL",
       "rut": "78128638-9"
+    },
+    "1343": {
+      "name": "SOCIEDAD DE SERVICIOS RUBI-K SPA",
+      "rut": "77375872-7"
+    },
+    "1344": {
+      "name": "Odontología Integral CPCB SpA",
+      "rut": "77594246-0"
+    },
+    "1345": {
+      "name": "Ana Maria Carrasco Navarrete",
+      "rut": "16902003-5"
     }
   },
   "months": [
