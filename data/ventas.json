@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:57:43.511968Z",
+  "updated_at": "2026-12-21T17:25:18.931552Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -3018,7 +3018,7 @@
       "rut": "77849946-0"
     },
     "942": {
-      "name": "Nazarena Francisca Avila Yañez",
+      "name": "Nazarena Avila Yañez",
       "rut": "18652664-3"
     },
     "943": {
@@ -4596,6 +4596,10 @@
     "1345": {
       "name": "Ana Maria Carrasco Navarrete",
       "rut": "16902003-5"
+    },
+    "1346": {
+      "name": "MONCLINIC SPA",
+      "rut": "78470703-2"
     }
   },
   "months": [
