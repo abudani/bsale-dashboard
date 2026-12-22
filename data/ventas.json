@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:25:18.931552Z",
+  "updated_at": "2026-12-22T15:26:26.056708Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -9138,10 +9138,10 @@
       "year": 2026,
       "month": 12,
       "count_facturas": 0,
-      "count_nc": 5,
+      "count_nc": 6,
       "neto_facturas": 0,
-      "neto_nc": 8759536,
-      "total_neto": -8759536,
+      "neto_nc": 10642061,
+      "total_neto": -10642061,
       "by_day": [],
       "by_vendor": {
         "Sin asignar": {
@@ -9151,10 +9151,14 @@
         "Daisy Ponce": {
           "count": 0,
           "neto": -1766410
+        },
+        "Cindy Monsalves": {
+          "count": 0,
+          "neto": -1882525
         }
       },
       "by_brand": {
-        "Teoxane": -7790578,
+        "Teoxane": -9673103,
         "RRS HA Long Lasting": -288558,
         "FINE": 0
       },
@@ -9166,6 +9170,11 @@
         },
         "Daisy Ponce": {
           "Teoxane": -1086010,
+          "RRS HA Long Lasting": 0,
+          "FINE": 0
+        },
+        "Cindy Monsalves": {
+          "Teoxane": -1882525,
           "RRS HA Long Lasting": 0,
           "FINE": 0
         }
