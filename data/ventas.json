@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:26:26.056708Z",
+  "updated_at": "2026-12-23T15:21:39.813075Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4600,6 +4600,10 @@
     "1346": {
       "name": "MONCLINIC SPA",
       "rut": "78470703-2"
+    },
+    "1347": {
+      "name": "SOCIEDAD DE SERVICIOS ODONTOLÓGICOS Y ASESORÍAS PROFESIONALES FRANCISCA LOYOLA DURÁN LTDA",
+      "rut": "77033065-3"
     }
   },
   "months": [
@@ -9138,10 +9142,10 @@
       "year": 2026,
       "month": 12,
       "count_facturas": 0,
-      "count_nc": 6,
+      "count_nc": 7,
       "neto_facturas": 0,
-      "neto_nc": 10642061,
-      "total_neto": -10642061,
+      "neto_nc": 12620748,
+      "total_neto": -12620748,
       "by_day": [],
       "by_vendor": {
         "Sin asignar": {
@@ -9155,11 +9159,15 @@
         "Cindy Monsalves": {
           "count": 0,
           "neto": -1882525
+        },
+        "Monica Urrutia": {
+          "count": 0,
+          "neto": -1978687
         }
       },
       "by_brand": {
         "Teoxane": -9673103,
-        "RRS HA Long Lasting": -288558,
+        "RRS HA Long Lasting": -2267245,
         "FINE": 0
       },
       "by_vendor_brand": {
@@ -9176,6 +9184,11 @@
         "Cindy Monsalves": {
           "Teoxane": -1882525,
           "RRS HA Long Lasting": 0,
+          "FINE": 0
+        },
+        "Monica Urrutia": {
+          "Teoxane": 0,
+          "RRS HA Long Lasting": -1978687,
           "FINE": 0
         }
       },
