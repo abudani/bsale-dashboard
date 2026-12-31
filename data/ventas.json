@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:42:24.070291Z",
+  "updated_at": "2026-12-31T15:54:03.236771Z",
   "users": {
     "7": "Cindy Monsalves",
     "9": "Daisy Ponce",
@@ -4608,6 +4608,14 @@
     "1348": {
       "name": "Mariana Rabajille Hizmeri",
       "rut": "18021851-3"
+    },
+    "1349": {
+      "name": "Servicios medicos y esteticos spa",
+      "rut": "78318739-6"
+    },
+    "1350": {
+      "name": "Dental Roma",
+      "rut": "77220622-4"
     }
   },
   "months": [
